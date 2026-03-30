@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="East African Pharmaceuticals PLC — GMP-certified manufacturer of quality, affordable medicines in Ethiopia since 1996. Trusted by hospitals and health agencies across East Africa."/>
+  <title>East African Pharmaceuticals (EAP) — Quality Medicines Since 1996</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/variables.css"/>
+  <link rel="stylesheet" href="css/reset.css"/>
+  <link rel="stylesheet" href="css/animations.css"/>
+  <link rel="stylesheet" href="css/global.css"/>
+  <link rel="stylesheet" href="css/home.css"/>
+</head>
+<body>
+
+<!-- ======== NAVBAR ======== -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <img src="assets/images/logo.png" alt="East African Pharmaceuticals" class="navbar__logo-img"/>
+      </a>
+      <ul class="navbar__links" role="list">
+        <li><a href="index.html"   class="navbar__link" id="nav-home">Home</a></li>
+        <li><a href="about.html"   class="navbar__link" id="nav-about">About Us</a></li>
+        <li><a href="products.html" class="navbar__link" id="nav-products">Products</a></li>
+        <li><a href="contact.html" class="navbar__link" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="btn btn-primary navbar__cta" id="navbar-cta">Get in Touch</a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="navbar__mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+  <a href="index.html"    class="navbar__mobile-link">Home</a>
+  <a href="about.html"    class="navbar__mobile-link">About Us</a>
+  <a href="products.html" class="navbar__mobile-link">Products</a>
+  <a href="contact.html"  class="navbar__mobile-link">Contact</a>
+</div>
+
+<main>
+
+<!-- ======== HERO ======== -->
+<section class="hero" id="hero">
+  <div class="hero__bg-image" aria-hidden="true"></div>
+  <canvas class="hero__canvas" id="hero-particles" aria-hidden="true"></canvas>
+  <div class="container">
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-dot"></span>
+        GMP Certified &amp; PIC/S Accredited &nbsp;·&nbsp; Manufacturing since 1996
+      </div>
+
+      <h1 class="hero__title reveal" data-delay="100">
+        Your Partner in<br/><em>Quality Medicines</em>
+      </h1>
+
+      <p class="hero__subtitle reveal" data-delay="200">
+        EAP has supplied hospitals, pharmacies, and health agencies across Ethiopia for nearly
+        three decades — with medicines manufactured to EFDA and international GMP standards.
+      </p>
+
+      <div class="hero__actions reveal" data-delay="300">
+        <a href="about.html"    class="btn btn-primary btn-lg" id="hero-discover">Our Story</a>
+        <a href="products.html" class="btn btn-outline-white btn-lg" id="hero-products">Browse Products</a>
+      </div>
+    </div>
+  </div>
+  <a href="#stats" class="hero__scroll" aria-label="Scroll down" id="hero-scroll">
+    <div class="hero__scroll-line"></div>
+  </a>
+</section>
+
+<!-- ======== STATS STRIP ======== -->
+<div class="stats-strip" id="stats">
+  <div class="stats-strip__grid">
+    <div class="stats-strip__item reveal">
+      <span class="stats-strip__number" data-count="20" data-suffix="+">20+</span>
+      <span class="stats-strip__label">Years in operation</span>
+    </div>
+    <div class="stats-strip__item reveal" data-delay="100">
+      <span class="stats-strip__number" data-count="33" data-suffix="+">33+</span>
+      <span class="stats-strip__label">Medicines registered with EFDA</span>
+    </div>
+    <div class="stats-strip__item reveal" data-delay="200">
+      <span class="stats-strip__number" data-count="200" data-suffix="+">200+</span>
+      <span class="stats-strip__label">Healthcare clients served</span>
+    </div>
+    <div class="stats-strip__item reveal" data-delay="300">
+      <span class="stats-strip__number" data-count="200" data-suffix="+">200+</span>
+      <span class="stats-strip__label">Staff across all departments</span>
+    </div>
+  </div>
+</div>
+
+<!-- ======== ABOUT TEASER ======== -->
+<section class="section" id="about-teaser">
+  <div class="container">
+    <div class="about-teaser">
+      <div class="about-teaser__image-wrap reveal reveal-left">
+        <div class="about-teaser__image-placeholder">
+          <img src="assets/images/eap-products.png" alt="EAP product range — multiple medicine boxes" class="about-teaser__real-img" loading="lazy"/>
+        </div>
+        <div class="about-teaser__float-badge">
+          <img src="assets/images/logo.png" alt="EAP Logo" class="about-teaser__float-logo"/>
+          <div class="about-teaser__float-badge-label">PIC/S GMP Certified</div>
+        </div>
+      </div>
+
+      <div class="about-teaser__text reveal reveal-right" data-delay="150">
+        <span class="section-label">About EAP</span>
+        <h2 class="section-title" style="font-size:36px;">Manufacturing quality medicines in Ethiopia since 1996</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle">
+          East African Pharmaceuticals was built with one clear objective — to manufacture essential
+          medicines that meet international quality standards and reach the patients who need them.
+          From our facility in Addis Ababa, we've done exactly that for nearly three decades.
+        </p>
+        <p class="section-subtitle" style="margin-top:14px;">
+          In 2015, we modernised our plant to align with EFDA and current GMP requirements. Today,
+          our teams in production, quality control, R&amp;D, and engineering manage a catalogue of
+          33+ registered medicines supplied to hospitals, clinics, and health agencies across Ethiopia.
+        </p>
+        <div class="cert-badges">
+          <span class="cert-badge">
+            <i class="fa-icon fa-solid fa-shield-halved ico--sm"></i>
+            GMP Certified
+          </span>
+          <span class="cert-badge">
+            <i class="fa-icon fa-solid fa-award ico--sm"></i>
+            PIC/S Accredited
+          </span>
+          <span class="cert-badge">
+            <i class="fa-icon fa-solid fa-check ico--sm"></i>
+            EFDA Compliant
+          </span>
+        </div>
+        <div style="margin-top:28px;">
+          <a href="about.html" class="btn btn-primary" id="about-link">
+            Learn more about us
+            <i class="fa-icon fa-solid fa-arrow-right ico--sm"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PRODUCTS PREVIEW ======== -->
+<section class="section section--muted" id="products-preview">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">What We Make</span>
+      <h2 class="section-title" style="font-size:34px;">A broad range of essential medicines</h2>
+      <p class="section-subtitle">From antibiotics to antidiabetics — manufactured to consistent quality standards across every category.</p>
+    </div>
+
+    <div class="products-preview__grid">
+      <div class="category-card reveal">
+        <div class="category-card__icon-wrap">
+          <i class="fa-icon fa-solid fa-bolt ico--md"></i>
+        </div>
+        <div class="category-card__title">Antibiotics</div>
+        <div class="category-card__drugs">NORFLOX® 400 · SEDAZOLE® 500 · X-WORM® 500</div>
+        <div class="category-card__count">3 products</div>
+      </div>
+      <div class="category-card reveal" data-delay="80">
+        <div class="category-card__icon-wrap">
+          <i class="fa-icon fa-solid fa-heart-pulse ico--md"></i>
+        </div>
+        <div class="category-card__title">Antidiabetics</div>
+        <div class="category-card__drugs">EAPAMET™ 500 · GLEAP®M 500/2</div>
+        <div class="category-card__count">2 products</div>
+      </div>
+      <div class="category-card reveal" data-delay="160">
+        <div class="category-card__icon-wrap">
+          <i class="fa-icon fa-solid fa-heart ico--md"></i>
+        </div>
+        <div class="category-card__title">Antihypertensives</div>
+        <div class="category-card__drugs">ATENOL® 50 (Atenolol)</div>
+        <div class="category-card__count">1 product</div>
+      </div>
+      <div class="category-card reveal" data-delay="240">
+        <div class="category-card__icon-wrap">
+          <i class="fa-icon fa-solid fa-pills ico--md"></i>
+        </div>
+        <div class="category-card__title">Antipain &amp; Anti-inflammatory</div>
+        <div class="category-card__drugs">MELOCAM® 15 · EAPAMOL® · EAPAMOL® Extra</div>
+        <div class="category-card__count">3 products</div>
+      </div>
+      <div class="category-card reveal" data-delay="320">
+        <div class="category-card__icon-wrap">
+          <i class="fa-icon fa-solid fa-flask ico--md"></i>
+        </div>
+        <div class="category-card__title">Anti-ulcer</div>
+        <div class="category-card__drugs">OMEAP® 20 · NEXAP® 40</div>
+        <div class="category-card__count">2 products</div>
+      </div>
+      <div class="category-card reveal" data-delay="400">
+        <div class="category-card__icon-wrap">
+          <i class="fa-icon fa-solid fa-layer-group ico--md"></i>
+        </div>
+        <div class="category-card__title">More categories</div>
+        <div class="category-card__drugs">Antihistamine · Antigout · Specialty treatments</div>
+        <div class="category-card__count">3+ products</div>
+      </div>
+    </div>
+
+    <div style="margin-top:44px;" class="reveal">
+      <a href="products.html" class="btn btn-primary btn-lg" id="view-all-products">
+        View full catalogue
+        <i class="fa-icon fa-solid fa-arrow-right ico--sm"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======== WHY EAP (open text layout, no card boxes) ======== -->
+<section class="section section--dark" id="why-eap">
+  <div class="container">
+    <div class="features-layout">
+      <div class="features-layout__intro reveal">
+        <span class="section-label" style="color:var(--clr-primary);">Why EAP</span>
+        <h2 class="section-title section-title--white" style="font-size:32px;">Built around quality. Focused on access.</h2>
+        <div class="divider"></div>
+        <p class="section-subtitle section-subtitle--white" style="font-size:15px;">
+          Our manufacturing standards, research pipeline, and pricing strategy are all shaped by a single
+          commitment — producing medicines that are both trustworthy and reachable.
+        </p>
+        <div style="margin-top:32px;">
+          <a href="about.html" class="btn btn-outline-white" id="why-learn-more">Read about our standards</a>
+        </div>
+      </div>
+
+      <div class="features-list reveal reveal-right" data-delay="100">
+        <div class="feature-item">
+          <i class="fa-icon fa-solid fa-building ico--lg feature-item__icon"></i>
+          <div class="feature-item__body">
+            <h3 class="feature-item__title">GMP-standard manufacturing</h3>
+            <p class="feature-item__desc">
+              Our Addis Ababa plant was rebuilt in 2015 to current PIC/S GMP standards — with solid dosage
+              production lines, full in-house quality testing, and regulated environmental controls.
+            </p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fa-icon fa-solid fa-flask ico--lg feature-item__icon"></i>
+          <div class="feature-item__body">
+            <h3 class="feature-item__title">Research-backed formulation</h3>
+            <p class="feature-item__desc">
+              Our R&amp;D team manages 25+ pipeline formulations — working to expand our registered
+              catalogue and improve existing products for the specific needs of the Ethiopian market.
+            </p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <i class="fa-icon fa-solid fa-pills ico--lg feature-item__icon"></i>
+          <div class="feature-item__body">
+            <h3 class="feature-item__title">Essential medicines, accessible pricing</h3>
+            <p class="feature-item__desc">
+              Every product in our catalogue is priced to be accessible. We believe the cost of treatment
+              should not be a barrier to receiving regulated, quality-assured medicines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== PARTNERS ======== -->
+<section class="section section--soft" id="partners">
+  <div class="container">
+    <div class="section-header section-header--center reveal">
+      <span class="section-label">Supply partnerships</span>
+      <h2 class="section-title" style="font-size:32px;">Trusted by leading health organisations</h2>
+    </div>
+    <div class="partners-list">
+      <div class="partner-card reveal">
+        <img src="assets/images/partner-epsa.jpg" alt="EPSA — Ethiopian Pharmaceutical Supply Agency" class="partner-card__logo"/>
+        <div class="partner-card__name">Ethiopian Pharmaceutical<br/>Supply Agency (EPSA)</div>
+      </div>
+      <div class="partner-card reveal" data-delay="150">
+        <img src="assets/images/partner-redcross.png" alt="Ethiopian Red Cross Society" class="partner-card__logo"/>
+        <div class="partner-card__name">Ethiopian Red Cross<br/>Society</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======== CTA BANNER ======== -->
+<section class="cta-banner" id="cta-home">
+  <div class="container">
+    <div class="cta-banner__inner reveal">
+      <h2 class="cta-banner__title">Talk to our commercial team</h2>
+      <p class="cta-banner__subtitle">Whether you're looking to source products, discuss a supply arrangement, or simply learn more — we're ready to help.</p>
+      <div class="cta-banner__actions">
+        <a href="contact.html"  class="btn btn-outline-white btn-lg" id="cta-contact">Get in touch</a>
+        <a href="products.html" class="btn btn-dark btn-lg" id="cta-products">Browse products</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======== FOOTER ======== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="index.html" class="footer__brand-logo">
+          <img src="assets/images/logo.png" alt="East African Pharmaceuticals" class="footer__brand-img"/>
+        </a>
+        <p class="footer__brand-desc">GMP-certified pharmaceutical manufacturer in Addis Ababa. Producing quality, affordable medicines for Ethiopia and East Africa since 1996.</p>
+        <div class="footer__social">
+          <a href="https://www.facebook.com/East-African-Pharma-PLC-107218901921521" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener">Fb</a>
+          <a href="https://twitter.com/EastPlc"                                        class="footer__social-link" aria-label="Twitter"  target="_blank" rel="noopener">X</a>
+          <a href="https://www.youtube.com/channel/UC18zIrUYKJuvDIsuinHoqEw"           class="footer__social-link" aria-label="YouTube"  target="_blank" rel="noopener">Yt</a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">In</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer__col-title">Company</h4>
+        <ul class="footer__links">
+          <li><a href="about.html#history" class="footer__link">Company history</a></li>
+          <li><a href="about.html#mvp"     class="footer__link">Mission &amp; values</a></li>
+          <li><a href="about.html#team"    class="footer__link">Our team</a></li>
+          <li><a href="about.html#certs"   class="footer__link">Certifications</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__col-title">Products</h4>
+        <ul class="footer__links">
+          <li><a href="products.html" class="footer__link">Human medicines</a></li>
+          <li><a href="products.html" class="footer__link">Specialty pharmaceuticals</a></li>
+          <li><a href="about.html#certs" class="footer__link">Quality assurance</a></li>
+          <li><a href="contact.html"  class="footer__link">Request a sample</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer__col-title">Contact</h4>
+        <div class="footer__contact-item">
+          <i class="fa-icon fa-solid fa-location-dot ico--sm footer__contact-icon"></i>
+          <span>Gerji Mebrat Hail, Jackros<br/>Addis Ababa, Ethiopia</span>
+        </div>
+        <div class="footer__contact-item">
+          <i class="fa-icon fa-solid fa-phone ico--sm footer__contact-icon"></i>
+          <span><a href="tel:+251116461457">+251-116-461-457</a></span>
+        </div>
+        <div class="footer__contact-item">
+          <i class="fa-icon fa-solid fa-envelope ico--sm footer__contact-icon"></i>
+          <span><a href="mailto:info@eastafricanpharma.com">info@eastafricanpharma.com</a></span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p class="footer__copyright">©2026 East African Pharmaceuticals PLC. All rights reserved.</p>
+      <p class="footer__credits">Powered by <a href="#">Abyssinia Digital Creator</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>
